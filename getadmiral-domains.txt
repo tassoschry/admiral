@@ -1,7 +1,7 @@
 ! Title: GetAdmiral Domains Filter List
-! Checksum: zNJcP867rFu0ZyNGXPxWVQ
-! Version: 202612072123
-! Last modified: 2026-12-07 21:23 UTC
+! Checksum: E9aeA61Eg6EIS1WpbXKWfw
+! Version: 202612141443
+! Last modified: 2026-12-14 14:43 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -56,7 +56,6 @@
 127.0.0.1 admiral.support
 127.0.0.1 admiral.website
 127.0.0.1 admiralcdn.com
-127.0.0.1 admiralexternal.com
 127.0.0.1 admlcdn.com
 127.0.0.1 adorableanger.com
 127.0.0.1 adorableattention.com
@@ -95,6 +94,7 @@
 127.0.0.1 applyless.com
 127.0.0.1 aquaticowl.com
 127.0.0.1 archswimming.com
+127.0.0.1 arcticamber.com
 127.0.0.1 aromamirror.com
 127.0.0.1 arrivegrowth.com
 127.0.0.1 articledemon.com
@@ -193,7 +193,6 @@
 127.0.0.1 breadbalance.com
 127.0.0.1 breakableinsurance.com
 127.0.0.1 breakfastboat.com
-127.0.0.1 breezybright.com
 127.0.0.1 breezygrove.com
 127.0.0.1 brianwould.com
 127.0.0.1 brighttoe.com
@@ -323,6 +322,7 @@
 127.0.0.1 consciouschairs.com
 127.0.0.1 consciouscheese.com
 127.0.0.1 consciousdirt.com
+127.0.0.1 consumerknowhow.com
 127.0.0.1 consumerzero.com
 127.0.0.1 controlhall.com
 127.0.0.1 convertbatch.com
@@ -336,7 +336,6 @@
 127.0.0.1 coralreverie.com
 127.0.0.1 coralwatches.com
 127.0.0.1 corgibeachday.com
-127.0.0.1 cosmicsculptor.com
 127.0.0.1 cosmosjackson.com
 127.0.0.1 costumeoffers.com
 127.0.0.1 costwinner.com
@@ -385,6 +384,7 @@
 127.0.0.1 cutechin.com
 127.0.0.1 cyclopsdial.com
 127.0.0.1 dailydesigned.com
+127.0.0.1 dailydivision.com
 127.0.0.1 damagedadvice.com
 127.0.0.1 damageddistance.com
 127.0.0.1 damdoor.com
@@ -429,7 +429,6 @@
 127.0.0.1 differentdesk.com
 127.0.0.1 difficultfog.com
 127.0.0.1 digestiondrawer.com
-127.0.0.1 digithalo.com
 127.0.0.1 dinnerquartz.com
 127.0.0.1 direfuldesk.com
 127.0.0.1 discreetfield.com
@@ -453,7 +452,6 @@
 127.0.0.1 drydrum.com
 127.0.0.1 dustydime.com
 127.0.0.1 dustyhammer.com
-127.0.0.1 dyecloud.com
 127.0.0.1 eagerflame.com
 127.0.0.1 eagerknight.com
 127.0.0.1 earnbaht.com
@@ -489,7 +487,6 @@
 127.0.0.1 engineertrick.com
 127.0.0.1 enigmaprint.com
 127.0.0.1 enigmaticcanyon.com
-127.0.0.1 enigmaticvoyage.com
 127.0.0.1 enormousearth.com
 127.0.0.1 enormousfoot.com
 127.0.0.1 enterdrama.com
@@ -628,6 +625,7 @@
 127.0.0.1 ghostwoodalbum.com
 127.0.0.1 gianthypes.com
 127.0.0.1 giddycoat.com
+127.0.0.1 gigkarma.com
 127.0.0.1 giraffepiano.com
 127.0.0.1 gitcrumbs.com
 127.0.0.1 givevacation.com
@@ -711,13 +709,11 @@
 127.0.0.1 honeybulb.com
 127.0.0.1 honorablehydrant.com
 127.0.0.1 honorableland.com
-127.0.0.1 hookconference.com
 127.0.0.1 hospitablehall.com
 127.0.0.1 hospitablehat.com
 127.0.0.1 humdrumhobbies.com
 127.0.0.1 hurtgrape.com
 127.0.0.1 hustlercoach.com
-127.0.0.1 hyperlegend.com
 127.0.0.1 hypnoticwound.com
 127.0.0.1 hystericalcloth.com
 127.0.0.1 hystericalfinger.com
@@ -737,6 +733,7 @@
 127.0.0.1 innocentlamp.com
 127.0.0.1 inputicicle.com
 127.0.0.1 inquisitiveinvention.com
+127.0.0.1 insulatech.com
 127.0.0.1 intelligentscissors.com
 127.0.0.1 intentlens.com
 127.0.0.1 internalcondition.com
@@ -813,11 +810,8 @@
 127.0.0.1 lumberamount.com
 127.0.0.1 lumberrule.com
 127.0.0.1 luminousboulevard.com
-127.0.0.1 luminouscatalyst.com
-127.0.0.1 luminoussculptor.com
 127.0.0.1 lumpylumber.com
 127.0.0.1 lunchroomlock.com
-127.0.0.1 lustroushaven.com
 127.0.0.1 luxformula.com
 127.0.0.1 lyricshook.com
 127.0.0.1 maddeningpowder.com
@@ -828,7 +822,6 @@
 127.0.0.1 magnificentarticle.com
 127.0.0.1 majesticwaterscape.com
 127.0.0.1 majesticwilderness.com
-127.0.0.1 makesimpact.com
 127.0.0.1 maliciousmusic.com
 127.0.0.1 manamoment.com
 127.0.0.1 mapbasin.com
@@ -852,7 +845,6 @@
 127.0.0.1 mediatescarf.com
 127.0.0.1 mediavine.com
 127.0.0.1 mediumshort.com
-127.0.0.1 mellowbike.com
 127.0.0.1 mellowhush.com
 127.0.0.1 melodiouschorus.com
 127.0.0.1 melodiouscomposition.com
@@ -879,6 +871,7 @@
 127.0.0.1 minorcattle.com
 127.0.0.1 minuteburst.com
 127.0.0.1 miscreantmoon.com
+127.0.0.1 missionrewards.com
 127.0.0.1 mistyhorizon.com
 127.0.0.1 mittencattle.com
 127.0.0.1 modifiedchaos.com
@@ -999,7 +992,6 @@
 127.0.0.1 piquantmeadow.com
 127.0.0.1 piquantpigs.com
 127.0.0.1 piquantprice.com
-127.0.0.1 piquantvortex.com
 127.0.0.1 pixeledhub.com
 127.0.0.1 pixeltrouble.com
 127.0.0.1 pixelvariety.com
@@ -1058,6 +1050,7 @@
 127.0.0.1 promiseair.com
 127.0.0.1 proofconvert.com
 127.0.0.1 propertypotato.com
+127.0.0.1 propsynergy.com
 127.0.0.1 protestcopy.com
 127.0.0.1 psychedelicarithmetic.com
 127.0.0.1 publicsofa.com
@@ -1232,7 +1225,6 @@
 127.0.0.1 sentrymagic.com
 127.0.0.1 separatesort.com
 127.0.0.1 seraphichorizon.com
-127.0.0.1 seraphicjubilee.com
 127.0.0.1 serendipityecho.com
 127.0.0.1 serenecascade.com
 127.0.0.1 serenepebble.com
@@ -1364,13 +1356,13 @@
 127.0.0.1 spysubstance.com
 127.0.0.1 squarecamel.com
 127.0.0.1 squeakzinc.com
-127.0.0.1 squealingturn.com
 127.0.0.1 stakedances.com
 127.0.0.1 stakingbasket.com
 127.0.0.1 stakingshock.com
 127.0.0.1 stakingsmile.com
 127.0.0.1 staleshow.com
 127.0.0.1 stalesummer.com
+127.0.0.1 stampknot.com
 127.0.0.1 starkscale.com
 127.0.0.1 startercost.com
 127.0.0.1 statshunt.com
@@ -1400,7 +1392,6 @@
 127.0.0.1 stockerator.com
 127.0.0.1 stockingsleet.com
 127.0.0.1 stockingsneeze.com
-127.0.0.1 stocktheme.com
 127.0.0.1 stomachscience.com
 127.0.0.1 stonetumble.com
 127.0.0.1 stopstomach.com
@@ -1424,7 +1415,6 @@
 127.0.0.1 sturdysnail.com
 127.0.0.1 stylishbuds.com
 127.0.0.1 subjectivepoint.com
-127.0.0.1 sublimequartz.com
 127.0.0.1 subseaagent.com
 127.0.0.1 subseasecurity.com
 127.0.0.1 substantialgrade.com
@@ -1574,7 +1564,6 @@
 127.0.0.1 venusgloria.com
 127.0.0.1 verdantanswer.com
 127.0.0.1 verdantlabyrinth.com
-127.0.0.1 verdantloom.com
 127.0.0.1 verdantsculpture.com
 127.0.0.1 verseballs.com
 127.0.0.1 vibrantcelebration.com
@@ -1655,6 +1644,7 @@
 127.0.0.1 zestywire.com
 127.0.0.1 zigzagcabin.com
 127.0.0.1 zipperxray.com
+127.0.0.1 zippywind.com
 127.0.0.1 zipthelake.com
 127.0.0.1 zlp6s.pw
 127.0.0.1 zonewedgeshaft.com
