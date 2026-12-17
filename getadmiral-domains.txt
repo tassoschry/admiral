@@ -1,7 +1,7 @@
 ! Title: GetAdmiral Domains Filter List
-! Checksum: E9aeA61Eg6EIS1WpbXKWfw
-! Version: 202612141443
-! Last modified: 2026-12-14 14:43 UTC
+! Checksum: fBmRUn8V9qlCwzn-xoBEeg
+! Version: 202612171743
+! Last modified: 2026-12-17 17:43 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -57,7 +57,6 @@
 127.0.0.1 admiral.website
 127.0.0.1 admiralcdn.com
 127.0.0.1 admlcdn.com
-127.0.0.1 adorableanger.com
 127.0.0.1 adorableattention.com
 127.0.0.1 adventurousamount.com
 127.0.0.1 afraidlanguage.com
@@ -384,7 +383,6 @@
 127.0.0.1 cutechin.com
 127.0.0.1 cyclopsdial.com
 127.0.0.1 dailydesigned.com
-127.0.0.1 dailydivision.com
 127.0.0.1 damagedadvice.com
 127.0.0.1 damageddistance.com
 127.0.0.1 damdoor.com
