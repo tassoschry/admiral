@@ -1,7 +1,7 @@
 ! Title: GetAdmiral Domains Filter List
-! Checksum: MyivZC0dO8GbFMsVOushYw
-! Version: 202612281829
-! Last modified: 2026-12-28 18:29 UTC
+! Checksum: CDURbwHWkmASTU57A1yQWw
+! Version: 202612291812
+! Last modified: 2026-12-29 18:12 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -49,7 +49,6 @@
 127.0.0.1 acridtwist.com
 127.0.0.1 actuallysheep.com
 127.0.0.1 actuallysnake.com
-127.0.0.1 adamantsnail.com
 127.0.0.1 addictedattention.com
 127.0.0.1 admiral.help
 127.0.0.1 admiral.network
@@ -82,7 +81,6 @@
 127.0.0.1 ambiguousincome.com
 127.0.0.1 ambrosialsummit.com
 127.0.0.1 amethystzenith.com
-127.0.0.1 amusedbucket.com
 127.0.0.1 analyzecorona.com
 127.0.0.1 ancientact.com
 127.0.0.1 annoyedairport.com
@@ -111,7 +109,6 @@
 127.0.0.1 automaticturkey.com
 127.0.0.1 availablerest.com
 127.0.0.1 avalonalbum.com
-127.0.0.1 averageactivity.com
 127.0.0.1 awakebird.com
 127.0.0.1 awarealley.com
 127.0.0.1 awzbijw.com
@@ -182,7 +179,6 @@
 127.0.0.1 bouncyproperty.com
 127.0.0.1 boundarybusiness.com
 127.0.0.1 boundlessargument.com
-127.0.0.1 boundlessbrake.com
 127.0.0.1 boundlessveil.com
 127.0.0.1 brainybasin.com
 127.0.0.1 branchborder.com
@@ -299,6 +295,7 @@
 127.0.0.1 coffeesidehustle.com
 127.0.0.1 coldbalance.com
 127.0.0.1 coldcallpro.com
+127.0.0.1 coldcreatives.com
 127.0.0.1 coloradoserves.com
 127.0.0.1 colorandnoise.com
 127.0.0.1 colossalclouds.com
@@ -419,7 +416,6 @@
 127.0.0.1 desirebucket.com
 127.0.0.1 desiredirt.com
 127.0.0.1 detailedgovernment.com
-127.0.0.1 detailedkitten.com
 127.0.0.1 detectdinner.com
 127.0.0.1 detectdiscovery.com
 127.0.0.1 detourgame.com
@@ -1643,6 +1639,7 @@
 127.0.0.1 zestywire.com
 127.0.0.1 zigzagcabin.com
 127.0.0.1 zipperxray.com
+127.0.0.1 zippywind.com
 127.0.0.1 zipthelake.com
 127.0.0.1 zlp6s.pw
 127.0.0.1 zonewedgeshaft.com
